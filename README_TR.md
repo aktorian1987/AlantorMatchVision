@@ -2,9 +2,16 @@
 
 # Alantor Match Vision (AMV)
 
+**v1.0.1**
+
+Bazı Classic 2D zoom seviyelerinde AMV’nin açılmasını veya maç özetlerinden sonra yeniden etkinleşmesini engelleyen hata giderildi. Bu durumda hem 2.5D perspektif hem de AMV ayarlar düğmesi kayboluyordu.
+
+FM27’yi kapatın ve indirilen dosyayı `SHA256SUMS.txt` ile doğrulayın. Daha önce Setup kullandıysanız 1.0.1 kurucusunu çalıştırıp aynı FM27 klasörünü onaylayın. Manuel kurulumda PluginOnly ZIP içindeki `BepInEx/plugins/AMV/` klasöründeki iki dosyayı aynı konuma kopyalayın. Ayarlarınızı ve BepInEx dosyalarını koruyun. Standalone paketini yalnızca BepInEx bulunmayan temiz kurulumlarda kullanın.
+
+
 ### **Classic 2D. Reimagined.**
 
-**[Son Sürümü İndir (`v1.0.0`)](https://github.com/aktorian1987/AlantorMatchVision/releases/latest)** · [Hata Bildir (Issues)](https://github.com/aktorian1987/AlantorMatchVision/issues)
+**[Son Sürümü İndir (`v1.0.1`)](https://github.com/aktorian1987/AlantorMatchVision/releases/latest)** · [Hata Bildir (Issues)](https://github.com/aktorian1987/AlantorMatchVision/issues)
 
 *[English](README.md) | Türkçe*
 
@@ -43,17 +50,17 @@
 
 ---
 
-## İndirme Seçenekleri (`v1.0.0`)
+## İndirme Seçenekleri (`v1.0.1`)
 
-Tüm resmi yayın paketleri [Releases (`v1.0.0`)](https://github.com/aktorian1987/AlantorMatchVision/releases/tag/v1.0.0) sayfasında (`Alantor Match Vision 1.0.0`) sunulur:
+Tüm resmi yayın paketleri [Releases (`v1.0.1`)](https://github.com/aktorian1987/AlantorMatchVision/releases/tag/v1.0.1) sayfasında (`Alantor Match Vision 1.0.1`) sunulur:
 
 | Paket | Kimler İçin | İçerik |
 |---|---|---|
-| `AlantorMatchVision-1.0.0-Windows-x64-Setup.exe` | **Çoğu kullanıcı için önerilen** | Markalı Windows Kurulum Sihirbazı (TR/EN), otomatik FM27 ve BepInEx tespiti, güvenli geri alma (rollback) ve ayar koruyan kaldırma yöneticisi |
-| `AlantorMatchVision-1.0.0-Windows-x64-Standalone.zip` | Taşınabilir manuel kurulum (henüz BepInEx yoksa) | AMV eklentisi + `BepInEx 6.0.0-be.794` (Windows x64 IL2CPP) + dokümantasyon ve lisanslar |
-| `AlantorMatchVision-1.0.0-Windows-x64-PluginOnly.zip` | Uyumlu BepInEx kurulu kullanıcılar | Yalnızca AMV eklenti dosyaları (`AMV.Perspective.dll`, `amvmarker`) + dokümantasyon |
-| `AlantorMatchVision-1.0.0-ThirdParty-Sources.zip` | LGPL uyumluluğu / açık kaynak doğrulaması | Paketlenen LGPL bileşenlerinin (`BepInEx`, `Il2CppInterop`, `UnityDoorstop`) eşleşen kaynak arşivleri |
-| `SHA256SUMS.txt` | Bütünlük doğrulaması | Tüm `v1.0.0` yayın dosyalarının resmi SHA-256 doğrulama kodları |
+| `AlantorMatchVision-1.0.1-Windows-x64-Setup.exe` | **Çoğu kullanıcı için önerilen** | Markalı Windows Kurulum Sihirbazı (TR/EN), otomatik FM27 ve BepInEx tespiti, güvenli geri alma (rollback) ve ayar koruyan kaldırma yöneticisi |
+| `AlantorMatchVision-1.0.1-Windows-x64-Standalone.zip` | Taşınabilir manuel kurulum (henüz BepInEx yoksa) | AMV eklentisi + `BepInEx 6.0.0-be.794` (Windows x64 IL2CPP) + dokümantasyon ve lisanslar |
+| `AlantorMatchVision-1.0.1-Windows-x64-PluginOnly.zip` | Uyumlu BepInEx kurulu kullanıcılar | Yalnızca AMV eklenti dosyaları (`AMV.Perspective.dll`, `amvmarker`) + dokümantasyon |
+| `AlantorMatchVision-1.0.1-ThirdParty-Sources.zip` | LGPL uyumluluğu / açık kaynak doğrulaması | Paketlenen LGPL bileşenlerinin (`BepInEx`, `Il2CppInterop`, `UnityDoorstop`) eşleşen kaynak arşivleri |
+| `SHA256SUMS.txt` | Bütünlük doğrulaması | Tüm `v1.0.1` yayın dosyalarının resmi SHA-256 doğrulama kodları |
 
 ---
 
@@ -61,7 +68,7 @@ Tüm resmi yayın paketleri [Releases (`v1.0.0`)](https://github.com/aktorian198
 
 ### Seçenek 1 — Windows Kurulum Sihirbazı (Önerilen)
 1. Football Manager 27 açıksa kapatın.
-2. `AlantorMatchVision-1.0.0-Windows-x64-Setup.exe` dosyasını çalıştırın.
+2. `AlantorMatchVision-1.0.1-Windows-x64-Setup.exe` dosyasını çalıştırın.
 3. Sihirbazı izleyin (FM27 ve mevcut BepInEx kurulumunu otomatik algılar veya FM27 klasörünü elle seçmenize izin verir).
 4. FM27'yi başlatın, **Classic 2D** görünümünde maça girin ve sağ üstteki **AMV** düğmesine tıklayarak ayarlarınızı yapın.
 
@@ -72,7 +79,7 @@ Tüm resmi yayın paketleri [Releases (`v1.0.0`)](https://github.com/aktorian198
 4. FM27'yi açın ve **Classic 2D** görünümüne geçin.
 
 ### Kaldırma
-- **Kurulum Sihirbazı:** Windows *Uygulamalar ve Özellikler* üzerinden (`Alantor Match Vision 1.0.0`) kaldırın. Ayar dosyanız (`com.alantor.matchvision.perspective.cfg`), FM27 dosyaları, ortak BepInEx altyapısı ve diğer modlar varsayılan olarak korunur. Ayar dosyasını silmek yalnızca açıkça onaylanan ayrı bir ikinci adımdır.
+- **Kurulum Sihirbazı:** Windows *Uygulamalar ve Özellikler* üzerinden (`Alantor Match Vision 1.0.1`) kaldırın. Ayar dosyanız (`com.alantor.matchvision.perspective.cfg`), FM27 dosyaları, ortak BepInEx altyapısı ve diğer modlar varsayılan olarak korunur. Ayar dosyasını silmek yalnızca açıkça onaylanan ayrı bir ikinci adımdır.
 - **Manuel ZIP:** Yalnızca `BepInEx\plugins\AMV\` klasörünü silin. Ortak `BepInEx` altyapısını, diğer modları ve yapılandırma (config) dosyalarını korumanız önerilir.
 
 Ayrıntılı kontroller, klavye kısayolları ve sorun giderme için [Kullanım Kılavuzu (TR)](docs/USER_GUIDE_TR.md) veya [User Guide (EN)](docs/USER_GUIDE_EN.md) belgesine bakın.
@@ -116,7 +123,7 @@ Bir hata veya görsel sorunla karşılaşırsanız [GitHub Issues](https://githu
 
 - **Alantor Match Vision**, **Copyright © 2026 Alantor** lisansına sahiptir. DRM ve obfuscation içermeyen ücretsiz, kapalı kaynaklı bir yazılımdır.
 - AMV içeren ekran görüntüleri, videolar ve canlı yayınlar (reklam gelirli ve sponsorlu içerikler dahil) açıkça serbesttir. AMV'nin kendisinin izinsiz satılması, yeniden paketlenmesi, aynalanması veya değiştirilmiş sürümlerinin dağıtılması yasaktır. Ayrıntılar için [LICENSE](LICENSE) dosyasına bakın.
-- Paketlenen açık kaynaklı üçüncü taraf bileşenler (`BepInEx`, `Il2CppInterop`, `UnityDoorstop`, `HarmonyX`, `MonoMod` ve çalışma zamanı kütüphaneleri) kendi açık kaynak lisanslarına tabidir. Ayrıntılar için [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) dosyasına ve `v1.0.0` yayını içindeki `AlantorMatchVision-1.0.0-ThirdParty-Sources.zip` arşivine bakın.
+- Paketlenen açık kaynaklı üçüncü taraf bileşenler (`BepInEx`, `Il2CppInterop`, `UnityDoorstop`, `HarmonyX`, `MonoMod` ve çalışma zamanı kütüphaneleri) kendi açık kaynak lisanslarına tabidir. Ayrıntılar için [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) dosyasına ve `v1.0.1` yayını içindeki `AlantorMatchVision-1.0.1-ThirdParty-Sources.zip` arşivine bakın.
 
 ---
 

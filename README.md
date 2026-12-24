@@ -2,9 +2,16 @@
 
 # Alantor Match Vision (AMV)
 
+**v1.0.1**
+
+Fixed an issue where certain native Classic 2D zoom levels could prevent AMV from activating or returning after match highlights, causing both the 2.5D perspective and the AMV settings button to disappear.
+
+Close FM27 and check the download against `SHA256SUMS.txt`. For an existing Setup installation, run the 1.0.1 installer and confirm the same FM27 folder. For a manual installation, copy the two files from the PluginOnly ZIP's `BepInEx/plugins/AMV/` folder into the matching folder. Keep your settings and existing BepInEx files. Use Standalone only for a clean installation without BepInEx.
+
+
 ### **Classic 2D. Reimagined.**
 
-**[Download Latest Release (`v1.0.0`)](https://github.com/aktorian1987/AlantorMatchVision/releases/latest)** · [Report an Issue](https://github.com/aktorian1987/AlantorMatchVision/issues)
+**[Download Latest Release (`v1.0.1`)](https://github.com/aktorian1987/AlantorMatchVision/releases/latest)** · [Report an Issue](https://github.com/aktorian1987/AlantorMatchVision/issues)
 
 *English | [Türkçe](README_TR.md)*
 
@@ -43,17 +50,17 @@
 
 ---
 
-## Download Options (`v1.0.0`)
+## Download Options (`v1.0.1`)
 
-All official release packages are provided on the [Releases (`v1.0.0`)](https://github.com/aktorian1987/AlantorMatchVision/releases/tag/v1.0.0) page (`Alantor Match Vision 1.0.0`):
+All official release packages are provided on the [Releases (`v1.0.1`)](https://github.com/aktorian1987/AlantorMatchVision/releases/tag/v1.0.1) page (`Alantor Match Vision 1.0.1`):
 
 | Package | Best For | Contents |
 |---|---|---|
-| `AlantorMatchVision-1.0.0-Windows-x64-Setup.exe` | **Recommended for most users** | Branded Windows Installer (EN/TR) with automatic FM27 & BepInEx detection, transaction rollback, and config-preserving uninstaller |
-| `AlantorMatchVision-1.0.0-Windows-x64-Standalone.zip` | Portable manual install (no BepInEx yet) | AMV plugin + `BepInEx 6.0.0-be.794` (Windows x64 IL2CPP) + documentation & licenses |
-| `AlantorMatchVision-1.0.0-Windows-x64-PluginOnly.zip` | Users who already have compatible BepInEx | AMV plugin files only (`AMV.Perspective.dll`, `amvmarker`) + documentation |
-| `AlantorMatchVision-1.0.0-ThirdParty-Sources.zip` | LGPL compliance / open-source verification | Matching corresponding source archives for bundled LGPL components (`BepInEx`, `Il2CppInterop`, `UnityDoorstop`) |
-| `SHA256SUMS.txt` | Integrity verification | Official SHA-256 checksums for all `v1.0.0` release files |
+| `AlantorMatchVision-1.0.1-Windows-x64-Setup.exe` | **Recommended for most users** | Branded Windows Installer (EN/TR) with automatic FM27 & BepInEx detection, transaction rollback, and config-preserving uninstaller |
+| `AlantorMatchVision-1.0.1-Windows-x64-Standalone.zip` | Portable manual install (no BepInEx yet) | AMV plugin + `BepInEx 6.0.0-be.794` (Windows x64 IL2CPP) + documentation & licenses |
+| `AlantorMatchVision-1.0.1-Windows-x64-PluginOnly.zip` | Users who already have compatible BepInEx | AMV plugin files only (`AMV.Perspective.dll`, `amvmarker`) + documentation |
+| `AlantorMatchVision-1.0.1-ThirdParty-Sources.zip` | LGPL compliance / open-source verification | Matching corresponding source archives for bundled LGPL components (`BepInEx`, `Il2CppInterop`, `UnityDoorstop`) |
+| `SHA256SUMS.txt` | Integrity verification | Official SHA-256 checksums for all `v1.0.1` release files |
 
 ---
 
@@ -61,7 +68,7 @@ All official release packages are provided on the [Releases (`v1.0.0`)](https://
 
 ### Option 1 — Windows Installer (Recommended)
 1. Close Football Manager 27 if it is running.
-2. Run `AlantorMatchVision-1.0.0-Windows-x64-Setup.exe`.
+2. Run `AlantorMatchVision-1.0.1-Windows-x64-Setup.exe`.
 3. Follow the installer wizard (automatically detects FM27 and existing BepInEx, or lets you choose your FM27 folder manually).
 4. Launch FM27, enter a match in **Classic 2D**, and click the **AMV** button in the top-right corner to adjust settings.
 
@@ -72,7 +79,7 @@ All official release packages are provided on the [Releases (`v1.0.0`)](https://
 4. Launch FM27 and switch to **Classic 2D**.
 
 ### Uninstallation
-- **Installer:** Uninstall via Windows *Apps & Features* (`Alantor Match Vision 1.0.0`). Your settings file (`com.alantor.matchvision.perspective.cfg`), FM27 files, shared BepInEx runtime, and other mods are preserved by default. Deleting your configuration file is an explicit, opt-in second step.
+- **Installer:** Uninstall via Windows *Apps & Features* (`Alantor Match Vision 1.0.1`). Your settings file (`com.alantor.matchvision.perspective.cfg`), FM27 files, shared BepInEx runtime, and other mods are preserved by default. Deleting your configuration file is an explicit, opt-in second step.
 - **Manual ZIP:** Remove only the `BepInEx\plugins\AMV\` folder. Keep the shared `BepInEx` infrastructure, other mods, and configuration files intact.
 
 For full controls, keyboard shortcuts, and troubleshooting, see the [User Guide (EN)](docs/USER_GUIDE_EN.md) or [Kullanım Kılavuzu (TR)](docs/USER_GUIDE_TR.md).
@@ -116,7 +123,7 @@ If you encounter a bug or visual issue, please report it via [GitHub Issues](htt
 
 - **Alantor Match Vision** is **Copyright © 2026 Alantor**. Free closed-source software with no DRM or obfuscation.
 - Screenshots, videos, and livestreams featuring AMV (including monetized and sponsored content) are explicitly permitted. Unauthorized resale, repackaging, mirroring, or distribution of modified AMV binaries is prohibited. See [LICENSE](LICENSE) for full terms.
-- Bundled open-source components (`BepInEx`, `Il2CppInterop`, `UnityDoorstop`, `HarmonyX`, `MonoMod`, and runtime libraries) remain governed by their respective open-source licenses. See [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) and `AlantorMatchVision-1.0.0-ThirdParty-Sources.zip` in the `v1.0.0` Release.
+- Bundled open-source components (`BepInEx`, `Il2CppInterop`, `UnityDoorstop`, `HarmonyX`, `MonoMod`, and runtime libraries) remain governed by their respective open-source licenses. See [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) and `AlantorMatchVision-1.0.1-ThirdParty-Sources.zip` in the `v1.0.1` Release.
 
 ---
 

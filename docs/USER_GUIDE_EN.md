@@ -1,4 +1,11 @@
-# Alantor Match Vision (AMV) — User Guide (`1.0.0`)
+# Alantor Match Vision (AMV) — User Guide (`1.0.1`)
+
+**v1.0.1**
+
+Fixed an issue where certain native Classic 2D zoom levels could prevent AMV from activating or returning after match highlights, causing both the 2.5D perspective and the AMV settings button to disappear.
+
+Close FM27 and check the download against `SHA256SUMS.txt`. For an existing Setup installation, run the 1.0.1 installer and confirm the same FM27 folder. For a manual installation, copy the two files from the PluginOnly ZIP's `BepInEx/plugins/AMV/` folder into the matching folder. Keep your settings and existing BepInEx files. Use Standalone only for a clean installation without BepInEx.
+
 
 ## 1. System Requirements & Verified Reference
 
@@ -15,7 +22,7 @@
 > **Important:** Always close Football Manager 27 before installing, updating, repairing, or uninstalling AMV. Never keep duplicate copies of `AMV.Perspective.dll` in `BepInEx\plugins\`.
 
 ### 2.1 Recommended: Windows Installer (`Setup.exe`)
-1. Download `AlantorMatchVision-1.0.0-Windows-x64-Setup.exe` from the official release source and verify its SHA-256 checksum (`1EBD82DA8FE70FD7DBEB3A0172388D27DA1765EE87D00B1984DEA7E0FA78E135`).
+1. Download `AlantorMatchVision-1.0.1-Windows-x64-Setup.exe` from the official release source and verify its SHA-256 checksum (`SHA256SUMS.txt`).
 2. Launch `Setup.exe` (automatically selects Turkish on Turkish Windows, or English on English and all other Windows languages).
 3. Accept the license agreement and review the auto-detected FM27 folder (or click **Browse...** to select it manually).
 4. Review the **Installation Summary**:
@@ -25,13 +32,13 @@
 5. Click **Install**, then **Finish**.
 
 ### 2.2 Alternative: Standalone ZIP (No Existing BepInEx)
-1. Download `AlantorMatchVision-1.0.0-Windows-x64-Standalone.zip` and verify its SHA-256 (`DB389853329FF6A98891D681A5F80A6A8A65867E7BEAED8E2654B724DF126A32`).
+1. Download `AlantorMatchVision-1.0.1-Windows-x64-Standalone.zip` and verify its SHA-256 (`SHA256SUMS.txt`).
 2. Do **not** extract `Standalone ZIP` directly over an existing BepInEx installation. If you already have compatible `BepInEx 6.0.0-be.794`, use **`PluginOnly ZIP`** instead.
 3. Extract the archive into your FM27 root folder (the folder containing `fm.exe`) so that `winhttp.dll`, `doorstop_config.ini`, `dotnet\`, `BepInEx\core\`, and `BepInEx\plugins\AMV\` are placed next to `fm.exe`.
 
 ### 2.3 Alternative: Plugin-Only ZIP (Compatible BepInEx Already Installed)
 1. Confirm you already have `BepInEx 6.0.0-be.794` (Windows x64 IL2CPP) installed in your FM27 folder.
-2. Download `AlantorMatchVision-1.0.0-Windows-x64-PluginOnly.zip` and verify its SHA-256 (`71CB1B6DE131603DEF0282E5EE2557C4C93B42705530981FA394C6BF44BD1259`).
+2. Download `AlantorMatchVision-1.0.1-Windows-x64-PluginOnly.zip` and verify its SHA-256 (`SHA256SUMS.txt`).
 3. Extract so the following two files exist in your FM27 folder:
    - `<FM27>\BepInEx\plugins\AMV\AMV.Perspective.dll`
    - `<FM27>\BepInEx\plugins\AMV\amvmarker`
@@ -115,9 +122,9 @@ All primary controls are available in the in-game AMV panel. Optional shortcuts 
 
 ## 7. Troubleshooting & FAQ
 
-- **AMV button does not appear in match:** Confirm you selected **Classic 2D** view (not 3D or Tactical), and check `<FM27>\BepInEx\LogOutput.log` for `Loading [AMV Perspective 1.0.0]`.
+- **AMV button does not appear in match:** Confirm you selected **Classic 2D** view (not 3D or Tactical), and check `<FM27>\BepInEx\LogOutput.log` for `Loading [AMV Perspective 1.0.1]`.
 - **Installer says BepInEx cannot be verified:** AMV requires `BepInEx 6.0.0-be.794` (`commit 54792c7c`) and refuses to blindly overwrite unknown or conflicting loaders to protect your existing mods.
 - **Installer says FM27 is running:** Close Football Manager 27 normally and wait a few seconds before retrying.
 - **Does AMV affect save files or match outcomes?** No. AMV modifies only visual rendering in Classic 2D and does not touch save files or simulation data.
 - **Does AMV require FMAE?** No. AMV is completely independent of FMAE.
-- **How do I report a bug?** Include: your FM27 platform & version, Windows version, AMV version (`1.0.0`), steps to reproduce, a screenshot if visual, and `<FM27>\BepInEx\LogOutput.log` (never share personal credentials or unrelated system files).
+- **How do I report a bug?** Include: your FM27 platform & version, Windows version, AMV version (`1.0.1`), steps to reproduce, a screenshot if visual, and `<FM27>\BepInEx\LogOutput.log` (never share personal credentials or unrelated system files).

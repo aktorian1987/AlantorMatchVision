@@ -1,5 +1,9 @@
 # Changelog — Alantor Match Vision (AMV)
 
+## [1.0.1] — Hotfix
+
+Fixed an issue where certain native Classic 2D zoom levels could prevent AMV from activating or returning after match highlights, causing both the 2.5D perspective and the AMV settings button to disappear.
+
 ## [1.0.0] — 2026-12-23
 
 **Classic 2D. Reimagined.** — First public release of **Alantor Match Vision** for **Football Manager 27** (Windows x64).

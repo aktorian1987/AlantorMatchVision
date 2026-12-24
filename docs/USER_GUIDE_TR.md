@@ -1,4 +1,11 @@
-# Alantor Match Vision (AMV) — Kullanıcı Kılavuzu (`1.0.0`)
+# Alantor Match Vision (AMV) — Kullanıcı Kılavuzu (`1.0.1`)
+
+**v1.0.1**
+
+Bazı Classic 2D zoom seviyelerinde AMV’nin açılmasını veya maç özetlerinden sonra yeniden etkinleşmesini engelleyen hata giderildi. Bu durumda hem 2.5D perspektif hem de AMV ayarlar düğmesi kayboluyordu.
+
+FM27’yi kapatın ve indirilen dosyayı `SHA256SUMS.txt` ile doğrulayın. Daha önce Setup kullandıysanız 1.0.1 kurucusunu çalıştırıp aynı FM27 klasörünü onaylayın. Manuel kurulumda PluginOnly ZIP içindeki `BepInEx/plugins/AMV/` klasöründeki iki dosyayı aynı konuma kopyalayın. Ayarlarınızı ve BepInEx dosyalarını koruyun. Standalone paketini yalnızca BepInEx bulunmayan temiz kurulumlarda kullanın.
+
 
 ## 1. Sistem Gereksinimleri ve Doğrulanmış Referans
 
@@ -15,7 +22,7 @@
 > **Önemli:** Kurulum, güncelleme, onarım veya kaldırma öncesinde Football Manager 27'yi tamamen kapatın. `BepInEx\plugins\` altında asla birden fazla `AMV.Perspective.dll` kopyası bulundurmayın.
 
 ### 2.1 Önerilen Yöntem: Windows Kurulum Sihirbazı (`Setup.exe`)
-1. `AlantorMatchVision-1.0.0-Windows-x64-Setup.exe` dosyasını resmi yayın kaynağından indirin ve SHA-256 değerini doğrulayın (`1EBD82DA8FE70FD7DBEB3A0172388D27DA1765EE87D00B1984DEA7E0FA78E135`).
+1. `AlantorMatchVision-1.0.1-Windows-x64-Setup.exe` dosyasını resmi yayın kaynağından indirin ve SHA-256 değerini doğrulayın (`SHA256SUMS.txt`).
 2. `Setup.exe`'yi çalıştırın (Türkçe Windows'ta otomatik Türkçe; İngilizce ve diğer tüm dillerde İngilizce açılır).
 3. Lisans metnini onaylayın ve otomatik tespit edilen FM27 klasörünü kontrol edin (bulunamazsa **Gözat...** ile elle seçin).
 4. **Kurulum Özeti** ekranını inceleyin:
@@ -25,13 +32,13 @@
 5. **Kur** ve ardından **Bitti** düğmesine tıklayın.
 
 ### 2.2 Alternatif: Standalone ZIP (BepInEx Kurulu Olmayanlar)
-1. `AlantorMatchVision-1.0.0-Windows-x64-Standalone.zip` dosyasını indirin ve SHA-256 değerini doğrulayın (`DB389853329FF6A98891D681A5F80A6A8A65867E7BEAED8E2654B724DF126A32`).
+1. `AlantorMatchVision-1.0.1-Windows-x64-Standalone.zip` dosyasını indirin ve SHA-256 değerini doğrulayın (`SHA256SUMS.txt`).
 2. `Standalone ZIP` paketini mevcut bir BepInEx kurulumunun üzerine doğrudan **çıkarmayın**. Zaten uyumlu `BepInEx 6.0.0-be.794` kuruluysa **`PluginOnly ZIP`** paketini kullanın.
 3. Arşivi FM27 kök klasörüne (`fm.exe` dosyasının bulunduğu dizin) çıkarın; `winhttp.dll`, `doorstop_config.ini`, `dotnet\`, `BepInEx\core\` ve `BepInEx\plugins\AMV\` doğrudan `fm.exe` yanında yer almalıdır.
 
 ### 2.3 Alternatif: Plugin-Only ZIP (Uyumlu BepInEx Kurulu Olanlar)
 1. FM27 klasörünüzde `BepInEx 6.0.0-be.794` (Windows x64 IL2CPP) kurulu olduğundan emin olun.
-2. `AlantorMatchVision-1.0.0-Windows-x64-PluginOnly.zip` dosyasını indirin ve SHA-256 değerini doğrulayın (`71CB1B6DE131603DEF0282E5EE2557C4C93B42705530981FA394C6BF44BD1259`).
+2. `AlantorMatchVision-1.0.1-Windows-x64-PluginOnly.zip` dosyasını indirin ve SHA-256 değerini doğrulayın (`SHA256SUMS.txt`).
 3. Aşağıdaki iki dosya FM27 klasörünüzde yer alacak şekilde çıkarın:
    - `<FM27>\BepInEx\plugins\AMV\AMV.Perspective.dll`
    - `<FM27>\BepInEx\plugins\AMV\amvmarker`
@@ -115,9 +122,9 @@ Temel kullanım yöntemi oyun içi AMV panelidir. İsteğe bağlı olarak FM27 o
 
 ## 7. Sorun Giderme ve SSS
 
-- **Maç ekranında AMV düğmesi görünmüyor:** **Classic 2D** görünümünde olduğunuzdan emin olun (3D veya Taktik değil) ve `<FM27>\BepInEx\LogOutput.log` dosyasında `Loading [AMV Perspective 1.0.0]` satırını kontrol edin.
+- **Maç ekranında AMV düğmesi görünmüyor:** **Classic 2D** görünümünde olduğunuzdan emin olun (3D veya Taktik değil) ve `<FM27>\BepInEx\LogOutput.log` dosyasında `Loading [AMV Perspective 1.0.1]` satırını kontrol edin.
 - **Kurulum Sihirbazı "Mevcut BepInEx doğrulanamadı" diyor:** AMV, `BepInEx 6.0.0-be.794` (`commit 54792c7c`) gerektirir; mevcut modlarınızı korumak için bilinmeyen veya çakışan yükleyicilerin üzerine otomatik yazmaz.
 - **Kurulum Sihirbazı FM27 çalışıyor diyor:** Football Manager 27'yi normal şekilde kapatıp birkaç saniye bekledikten sonra tekrar deneyin.
 - **AMV kayıt dosyalarını veya maç sonuçlarını etkiler mi?** Hayır. AMV yalnızca Classic 2D görsel çizimini değiştirir; kayıt dosyalarına ve maç simülasyonuna müdahale etmez.
 - **AMV için FMAE gerekli mi?** Hayır. AMV, FMAE'den tamamen bağımsızdır.
-- **Hata bildirirken hangi bilgiler gerekir?** FM27 platformu ve sürümü, Windows sürümü, AMV sürümü (`1.0.0`), hatanın yeniden üretim adımları, görsel bir sorunsa ekran görüntüsü ve `<FM27>\BepInEx\LogOutput.log` dosyası.
+- **Hata bildirirken hangi bilgiler gerekir?** FM27 platformu ve sürümü, Windows sürümü, AMV sürümü (`1.0.1`), hatanın yeniden üretim adımları, görsel bir sorunsa ekran görüntüsü ve `<FM27>\BepInEx\LogOutput.log` dosyası.
