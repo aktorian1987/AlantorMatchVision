@@ -2,16 +2,16 @@
 
 # Alantor Match Vision (AMV)
 
-**v1.0.1**
+**v1.0.2 — Uyumluluk Güncellemesi (Compatibility Update)**
 
-Bazı Classic 2D zoom seviyelerinde AMV’nin açılmasını veya maç özetlerinden sonra yeniden etkinleşmesini engelleyen hata giderildi. Bu durumda hem 2.5D perspektif hem de AMV ayarlar düğmesi kayboluyordu.
+Birleştirilmiş tek AMV eklenti DLL'i (`Il2CppInterop.Runtime 1.5.3.0`) ve dört katmanlı Kurulum Sihirbazı uyumluluk modeli ile `BepInEx 6.0.0-be.794` yanında `6.0.0-be.785` ve `6.0.0-be.791` sürümleri için doğrulanmış destek eklendi. Mevcut BepInEx dosyalarınız, ayarlarınız ve diğer kurulu modlarınız korunur. Mevcut tüm AMV görsel özellikleri ve `v1.0.1` Classic 2D zoom aktivasyon düzeltmesi aynen dahildir.
 
-FM27’yi kapatın ve indirilen dosyayı `SHA256SUMS.txt` ile doğrulayın. Daha önce Setup kullandıysanız 1.0.1 kurucusunu çalıştırıp aynı FM27 klasörünü onaylayın. Manuel kurulumda PluginOnly ZIP içindeki `BepInEx/plugins/AMV/` klasöründeki iki dosyayı aynı konuma kopyalayın. Ayarlarınızı ve BepInEx dosyalarını koruyun. Standalone paketini yalnızca BepInEx bulunmayan temiz kurulumlarda kullanın.
+FM27'yi kapatın ve indirilen dosyayı `SHA256SUMS.txt` ile doğrulayın. Çoğu kullanıcı için **Setup** önerilir; mevcut uyumlu BepInEx çekirdek dosyalarını değiştirmeden yalnızca AMV'yi günceller. Uyumlu mevcut BepInEx (`be.785`, `be.791`, `be.794`) üzerine manuel kurulum için **PluginOnly ZIP** kullanın. **Standalone ZIP** paketini yalnızca BepInEx bulunmayan temiz kurulumlarda kullanın (temiz kurulumlar `BepInEx 6.0.0-be.794` ile devam eder).
 
 
 ### **Classic 2D. Reimagined.**
 
-**[Son Sürümü İndir (`v1.0.1`)](https://github.com/aktorian1987/AlantorMatchVision/releases/latest)** · [Hata Bildir (Issues)](https://github.com/aktorian1987/AlantorMatchVision/issues)
+**[Son Sürümü İndir (`v1.0.2`)](https://github.com/aktorian1987/AlantorMatchVision/releases/latest)** · [Hata Bildir (Issues)](https://github.com/aktorian1987/AlantorMatchVision/issues)
 
 *[English](README.md) | Türkçe*
 
@@ -50,17 +50,17 @@ FM27’yi kapatın ve indirilen dosyayı `SHA256SUMS.txt` ile doğrulayın. Daha
 
 ---
 
-## İndirme Seçenekleri (`v1.0.1`)
+## İndirme Seçenekleri (`v1.0.2`)
 
-Tüm resmi yayın paketleri [Releases (`v1.0.1`)](https://github.com/aktorian1987/AlantorMatchVision/releases/tag/v1.0.1) sayfasında (`Alantor Match Vision 1.0.1`) sunulur:
+Tüm resmi yayın paketleri [Releases (`v1.0.2`)](https://github.com/aktorian1987/AlantorMatchVision/releases/tag/v1.0.2) sayfasında (`Alantor Match Vision v1.0.2 — Compatibility Update`) sunulur:
 
 | Paket | Kimler İçin | İçerik |
 |---|---|---|
-| `AlantorMatchVision-1.0.1-Windows-x64-Setup.exe` | **Çoğu kullanıcı için önerilen** | Markalı Windows Kurulum Sihirbazı (TR/EN), otomatik FM27 ve BepInEx tespiti, güvenli geri alma (rollback) ve ayar koruyan kaldırma yöneticisi |
-| `AlantorMatchVision-1.0.1-Windows-x64-Standalone.zip` | Taşınabilir manuel kurulum (henüz BepInEx yoksa) | AMV eklentisi + `BepInEx 6.0.0-be.794` (Windows x64 IL2CPP) + dokümantasyon ve lisanslar |
-| `AlantorMatchVision-1.0.1-Windows-x64-PluginOnly.zip` | Uyumlu BepInEx kurulu kullanıcılar | Yalnızca AMV eklenti dosyaları (`AMV.Perspective.dll`, `amvmarker`) + dokümantasyon |
-| `AlantorMatchVision-1.0.1-ThirdParty-Sources.zip` | LGPL uyumluluğu / açık kaynak doğrulaması | Paketlenen LGPL bileşenlerinin (`BepInEx`, `Il2CppInterop`, `UnityDoorstop`) eşleşen kaynak arşivleri |
-| `SHA256SUMS.txt` | Bütünlük doğrulaması | Tüm `v1.0.1` yayın dosyalarının resmi SHA-256 doğrulama kodları |
+| `AlantorMatchVision-1.0.2-Windows-x64-Setup.exe` | **Çoğu kullanıcı için önerilen** | Markalı Windows Kurulum Sihirbazı (TR/EN), otomatik FM27 ve dört katmanlı BepInEx tespiti (`be.785` / `be.791` / `be.794` doğrulanmış), güvenli geri alma (rollback) ve ayar koruyan kaldırma yöneticisi |
+| `AlantorMatchVision-1.0.2-Windows-x64-Standalone.zip` | Taşınabilir manuel kurulum (henüz BepInEx yoksa) | AMV eklentisi + `BepInEx 6.0.0-be.794` (Windows x64 IL2CPP) + dokümantasyon ve lisanslar |
+| `AlantorMatchVision-1.0.2-Windows-x64-PluginOnly.zip` | Uyumlu BepInEx (`be.785`, `be.791` veya `be.794`) kurulu kullanıcılar | Yalnızca AMV eklenti dosyaları (`AMV.Perspective.dll`, `amvmarker`) + dokümantasyon |
+| `AlantorMatchVision-1.0.2-ThirdParty-Sources.zip` | LGPL uyumluluğu / açık kaynak doğrulaması | Paketlenen LGPL bileşenlerinin (`BepInEx`, `Il2CppInterop`, `UnityDoorstop`) eşleşen kaynak arşivleri |
+| `SHA256SUMS.txt` | Bütünlük doğrulaması | Tüm `v1.0.2` yayın dosyalarının resmi SHA-256 doğrulama kodları |
 
 ---
 
@@ -68,18 +68,18 @@ Tüm resmi yayın paketleri [Releases (`v1.0.1`)](https://github.com/aktorian198
 
 ### Seçenek 1 — Windows Kurulum Sihirbazı (Önerilen)
 1. Football Manager 27 açıksa kapatın.
-2. `AlantorMatchVision-1.0.1-Windows-x64-Setup.exe` dosyasını çalıştırın.
-3. Sihirbazı izleyin (FM27 ve mevcut BepInEx kurulumunu otomatik algılar veya FM27 klasörünü elle seçmenize izin verir).
+2. `AlantorMatchVision-1.0.2-Windows-x64-Setup.exe` dosyasını çalıştırın.
+3. Sihirbazı izleyin (FM27 ve mevcut BepInEx kurulumunu otomatik algılar, doğrulanmış `be.785` / `be.791` / `be.794` kurulumlarını ve diğer modları korur, doğrulanmamış BepInEx 6 IL2CPP sürümlerinde açık uyarı verir veya FM27 klasörünü elle seçmenize izin verir).
 4. FM27'yi başlatın, **Classic 2D** görünümünde maça girin ve sağ üstteki **AMV** düğmesine tıklayarak ayarlarınızı yapın.
 
 ### Seçenek 2 — Taşınabilir ZIP (`Standalone` veya `PluginOnly`)
 1. Football Manager 27'yi kapatın.
-2. `Standalone ZIP` paketini mevcut bir BepInEx kurulumunun üzerine doğrudan **çıkarmayın**. Bilgisayarınızda zaten uyumlu `BepInEx 6.0.0-be.794` kuruluysa **`PluginOnly ZIP`** paketini kullanın.
+2. `Standalone ZIP` paketini mevcut bir BepInEx kurulumunun üzerine doğrudan **çıkarmayın**. Bilgisayarınızda zaten uyumlu `BepInEx 6.0.0-be.785`, `6.0.0-be.791` veya `6.0.0-be.794` (IL2CPP x64) kuruluysa **`PluginOnly ZIP`** paketini kullanın.
 3. Seçtiğiniz ZIP arşivini doğrudan Football Manager 27 kurulum dizinine (`fm.exe` dosyasının bulunduğu klasöre) çıkarın.
 4. FM27'yi açın ve **Classic 2D** görünümüne geçin.
 
 ### Kaldırma
-- **Kurulum Sihirbazı:** Windows *Uygulamalar ve Özellikler* üzerinden (`Alantor Match Vision 1.0.1`) kaldırın. Ayar dosyanız (`com.alantor.matchvision.perspective.cfg`), FM27 dosyaları, ortak BepInEx altyapısı ve diğer modlar varsayılan olarak korunur. Ayar dosyasını silmek yalnızca açıkça onaylanan ayrı bir ikinci adımdır.
+- **Kurulum Sihirbazı:** Windows *Uygulamalar ve Özellikler* üzerinden (`Alantor Match Vision 1.0.2`) kaldırın. Ayar dosyanız (`com.alantor.matchvision.perspective.cfg`), FM27 dosyaları, ortak BepInEx altyapısı ve diğer modlar varsayılan olarak korunur. Ayar dosyasını silmek yalnızca açıkça onaylanan ayrı bir ikinci adımdır.
 - **Manuel ZIP:** Yalnızca `BepInEx\plugins\AMV\` klasörünü silin. Ortak `BepInEx` altyapısını, diğer modları ve yapılandırma (config) dosyalarını korumanız önerilir.
 
 Ayrıntılı kontroller, klavye kısayolları ve sorun giderme için [Kullanım Kılavuzu (TR)](docs/USER_GUIDE_TR.md) veya [User Guide (EN)](docs/USER_GUIDE_EN.md) belgesine bakın.
@@ -88,9 +88,10 @@ Ayrıntılı kontroller, klavye kısayolları ve sorun giderme için [Kullanım 
 
 ## Doğrulanmış Uyumluluk
 
-- **Doğrulanmış Ortam:** **Windows 11 x64** — **Epic Games Football Manager 27** (`BepInEx 6.0.0-be.794` IL2CPP x64, Direct3D 11, `1920×1080` `16:9`).
+- **Doğrulanmış Ortam:** **Windows 11 x64** — **Epic Games Football Manager 27** (`BepInEx 6.0.0-be.785`, `6.0.0-be.791` ve `6.0.0-be.794` IL2CPP x64, Direct3D 11, `1920×1080` `16:9`).
 - **Canlı Test Edilmemiş Ortamlar (`NOT LIVE-TESTED`):**
-  - **İşletim Sistemi / Mağaza:** Windows 10 x64, Steam Windows x64.
+  - **İşletim Sistemi / Mağaza:** Windows 10 x64, Steam Windows x64 (gerçek Steam + `be.785` + 15 modlu çoklu eklenti kullanıcı ortamları dahil).
+  - **Üçüncü Taraf Mod Kombinasyonları:** Test edilen üç BepInEx sürümüyle uyumluluk, tüm üçüncü taraf mod kombinasyonlarının canlı test edildiği anlamına gelmez; ancak AMV mevcut BepInEx ve üçüncü taraf mod dosyalarını korur.
   - **Ekran Çözünürlükleri:** `1440p` ve `4K` ekranlar.
   - **Ekran Oranları:** `16:9` dışı ekran oranları (ör. `21:9` ultrawide).
   - **Diğer Yapılandırmalar:** FMAE ile eşzamanlı canlı kullanım ve `%125`/`%150` Windows DPI ölçekleme.

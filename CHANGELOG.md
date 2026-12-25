@@ -1,5 +1,21 @@
 # Changelog — Alantor Match Vision (AMV)
 
+## [1.0.2] — Compatibility Update
+
+### Cross-Version BepInEx Compatibility (Single DLL)
+- **Single Plugin DLL Across BepInEx 6 IL2CPP Builds:** `AMV.Perspective.dll` now targets pinned `Il2CppInterop.Runtime 1.5.3.0` compile-time references with SHA-256 build verification, enabling a single AMV DLL to load cleanly on `BepInEx 6.0.0-be.785`, `6.0.0-be.791`, and `6.0.0-be.794` (Windows x64 IL2CPP) without modifying existing BepInEx runtime files.
+
+### Four-Tier Installer Compatibility & Mod Preservation
+- **Verified Compatible (`be.785`, `be.791`, `be.794`):** Setup automatically recognizes verified official BepInEx 6 IL2CPP builds and installs or updates only AMV while keeping your existing BepInEx files, configuration, and third-party mods untouched.
+- **Unverified Compatible Opt-In:** For other structurally valid BepInEx 6 x64 IL2CPP builds meeting the runtime prerequisites, Setup displays a clear warning and allows proceeding only with explicit user confirmation (defaulting to cancel).
+- **Safe Blocking:** Mono, 32-bit, BepInEx 5, MelonLoader, and incomplete/corrupted installations remain blocked without touching game files.
+- **Dual Proxy Advisory:** Detects when both `winhttp.dll` and `version.dll` are present and informs the user without deleting or modifying either file.
+- **Clean Install Default Unchanged:** Clean `Setup.exe` and `Standalone ZIP` installs continue to bundle official `BepInEx 6.0.0-be.794`.
+
+### Verified Platform Scope
+- Live-verified on **Windows 11 x64 — Epic Games Football Manager 27** (`27.2.1` / Unity `6000.3.18f1-custom2`) across `BepInEx 6.0.0-be.785`, `6.0.0-be.791`, and `6.0.0-be.794`.
+- Steam Windows x64, Windows 10 x64, and third-party mod pack combinations have not been live-tested in this release.
+
 ## [1.0.1] — Hotfix
 
 Fixed an issue where certain native Classic 2D zoom levels could prevent AMV from activating or returning after match highlights, causing both the 2.5D perspective and the AMV settings button to disappear.

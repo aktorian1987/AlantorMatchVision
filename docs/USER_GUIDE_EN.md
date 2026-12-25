@@ -1,17 +1,17 @@
-# Alantor Match Vision (AMV) — User Guide (`1.0.1`)
+# Alantor Match Vision (AMV) — User Guide (`1.0.2`)
 
-**v1.0.1**
+**v1.0.2 — Compatibility Update**
 
-Fixed an issue where certain native Classic 2D zoom levels could prevent AMV from activating or returning after match highlights, causing both the 2.5D perspective and the AMV settings button to disappear.
+Adds single-DLL compatibility across `BepInEx 6.0.0-be.785`, `6.0.0-be.791`, and `6.0.0-be.794` (Windows x64 IL2CPP) and introduces a four-tier Setup compatibility model that preserves your existing BepInEx installation, settings, and third-party mods.
 
-Close FM27 and check the download against `SHA256SUMS.txt`. For an existing Setup installation, run the 1.0.1 installer and confirm the same FM27 folder. For a manual installation, copy the two files from the PluginOnly ZIP's `BepInEx/plugins/AMV/` folder into the matching folder. Keep your settings and existing BepInEx files. Use Standalone only for a clean installation without BepInEx.
+Close FM27 and check the download against `SHA256SUMS.txt`. For an existing Setup installation, run the `1.0.2` installer and confirm the same FM27 folder. For a manual installation over compatible BepInEx (`be.785`, `be.791`, or `be.794`), copy the two files from the `PluginOnly ZIP`'s `BepInEx/plugins/AMV/` folder into the matching folder. Keep your settings and existing BepInEx files. Use `Standalone ZIP` only for a clean installation without BepInEx.
 
 
 ## 1. System Requirements & Verified Reference
 
 - **OS:** Windows 11 64-bit (x64) *(verified reference; Windows 10 x64 is not yet live-verified)*.
 - **Game:** Football Manager 27 (Windows x64 IL2CPP, tested on `27.2.1` / Unity `6000.3.18f1-custom2`).
-- **Required Mod Loader:** `BepInEx 6.0.0-be.794` (`commit 54792c7c`, Windows x64 IL2CPP).
+- **Compatible Mod Loader:** Live-verified with `BepInEx 6.0.0-be.785`, `6.0.0-be.791`, and `6.0.0-be.794` (Windows x64 IL2CPP). Clean `Setup.exe` and `Standalone ZIP` installs bundle official `BepInEx 6.0.0-be.794` (`commit 54792c7c`).
 - **Disk Space:** ~`95 MB` for full installation (including BepInEx + `.NET 6.0.7` runtime); `< 1 MB` for Plugin-Only.
 - **Not Supported:** Microsoft Store / Game Pass, macOS, Linux/Proton, and other Football Manager versions.
 
@@ -22,23 +22,25 @@ Close FM27 and check the download against `SHA256SUMS.txt`. For an existing Setu
 > **Important:** Always close Football Manager 27 before installing, updating, repairing, or uninstalling AMV. Never keep duplicate copies of `AMV.Perspective.dll` in `BepInEx\plugins\`.
 
 ### 2.1 Recommended: Windows Installer (`Setup.exe`)
-1. Download `AlantorMatchVision-1.0.1-Windows-x64-Setup.exe` from the official release source and verify its SHA-256 checksum (`SHA256SUMS.txt`).
+1. Download `AlantorMatchVision-1.0.2-Windows-x64-Setup.exe` from the official release source and verify its SHA-256 checksum (`SHA256SUMS.txt`).
 2. Launch `Setup.exe` (automatically selects Turkish on Turkish Windows, or English on English and all other Windows languages).
 3. Accept the license agreement and review the auto-detected FM27 folder (or click **Browse...** to select it manually).
 4. Review the **Installation Summary**:
-   - If BepInEx is not installed, Setup installs `BepInEx 6.0.0-be.794` + AMV.
-   - If verified compatible `BepInEx 6.0.0-be.794` is already present, Setup installs only AMV and leaves BepInEx untouched.
-   - If an incompatible/unknown BepInEx or conflicting mod loader is detected, Setup stops safely without overwriting your files.
+   - **No BepInEx installed:** Setup installs `BepInEx 6.0.0-be.794` + AMV.
+   - **Verified Compatible BepInEx (`be.785`, `be.791`, `be.794`):** Setup installs or updates only AMV and leaves your existing BepInEx files and other mods untouched.
+   - **Unverified Compatible BepInEx 6 IL2CPP:** Setup clearly warns that the build is not live-verified and lets you proceed only if you explicitly opt in (otherwise cancels safely with zero file changes).
+   - **Incompatible or incomplete setup (Mono, 32-bit, BepInEx 5, MelonLoader, corrupted):** Setup stops safely without modifying any files.
+   - **Dual proxy (`winhttp.dll` + `version.dll`):** Setup informs you that both proxy files exist and does not delete or modify either one.
 5. Click **Install**, then **Finish**.
 
 ### 2.2 Alternative: Standalone ZIP (No Existing BepInEx)
-1. Download `AlantorMatchVision-1.0.1-Windows-x64-Standalone.zip` and verify its SHA-256 (`SHA256SUMS.txt`).
-2. Do **not** extract `Standalone ZIP` directly over an existing BepInEx installation. If you already have compatible `BepInEx 6.0.0-be.794`, use **`PluginOnly ZIP`** instead.
+1. Download `AlantorMatchVision-1.0.2-Windows-x64-Standalone.zip` and verify its SHA-256 (`SHA256SUMS.txt`).
+2. Do **not** blindly extract over an existing different BepInEx installation.
 3. Extract the archive into your FM27 root folder (the folder containing `fm.exe`) so that `winhttp.dll`, `doorstop_config.ini`, `dotnet\`, `BepInEx\core\`, and `BepInEx\plugins\AMV\` are placed next to `fm.exe`.
 
 ### 2.3 Alternative: Plugin-Only ZIP (Compatible BepInEx Already Installed)
-1. Confirm you already have `BepInEx 6.0.0-be.794` (Windows x64 IL2CPP) installed in your FM27 folder.
-2. Download `AlantorMatchVision-1.0.1-Windows-x64-PluginOnly.zip` and verify its SHA-256 (`SHA256SUMS.txt`).
+1. Confirm you already have compatible `BepInEx 6.0.0-be.785`, `6.0.0-be.791`, or `6.0.0-be.794` (Windows x64 IL2CPP) installed in your FM27 folder.
+2. Download `AlantorMatchVision-1.0.2-Windows-x64-PluginOnly.zip` and verify its SHA-256 (`SHA256SUMS.txt`).
 3. Extract so the following two files exist in your FM27 folder:
    - `<FM27>\BepInEx\plugins\AMV\AMV.Perspective.dll`
    - `<FM27>\BepInEx\plugins\AMV\amvmarker`
@@ -106,14 +108,15 @@ All primary controls are available in the in-game AMV panel. Optional shortcuts 
 
 ### 5.2 Uninstalling a Manual ZIP Installation
 1. Close Football Manager 27.
-2. Delete only `<FM27>\BepInEx\plugins\AMV\` (`AMV.Perspective.dll` and `amvmarker`).
-3. Keep the shared `BepInEx\` infrastructure, `dotnet\`, `winhttp.dll`, other mods, and configuration files (`BepInEx\config\com.alantor.matchvision.perspective.cfg`) intact.
+2. Delete `<FM27>\BepInEx\plugins\AMV\` (`AMV.Perspective.dll` and `amvmarker`).
+3. Optionally delete `<FM27>\BepInEx\config\com.alantor.matchvision.perspective.cfg` if you do not want to keep your saved settings.
+4. Leave `BepInEx\`, `dotnet\`, and `winhttp.dll` intact if you use other mods.
 
 ---
 
 ## 6. Known Limitations
 
-- **Verified Scope:** Live-verified on Epic Games FM27 (**Windows 11 x64**, `27.2.1` / Unity `6000.3.18f1-custom2`, `1920×1080` `16:9`). **Not live-tested:** Windows 10 x64, Steam Windows x64, `1440p`/`4K` resolutions, non-`16:9` aspect ratios (e.g., `21:9`), clean BepInEx-free Standalone live install, FMAE simultaneous runtime, and `125%`/`150%` Windows DPI scaling.
+- **Verified Scope:** Live-verified on Epic Games FM27 (Windows 11 x64, `27.2.1` / Unity `6000.3.18f1-custom2`) across `BepInEx 6.0.0-be.785`, `6.0.0-be.791`, and `6.0.0-be.794`. Steam Windows x64, Windows 10 x64, third-party mod pack combinations, FMAE simultaneous runtime, and `125%`/`150%` Windows DPI scaling have not been live-verified yet.
 - **Stadium & Resolution Variety:** Verified on two distinct stadiums at `1920×1080` (`16:9`); third open/small stadium and ultrawide/4K live UI checks remain pending.
 - **Missing `amvmarker` Fallback:** If `amvmarker` is missing or incompatible with a future Unity update, AMV falls back to `Flat` player markers while keeping camera and UI functional.
 - **Visual-Only Scope:** Click selection adjustment applies within the pitch rectangle; `BallPreview` applies in `Balanced` marker shape (`GroundBallAlignment` applies in all shapes).
@@ -122,9 +125,10 @@ All primary controls are available in the in-game AMV panel. Optional shortcuts 
 
 ## 7. Troubleshooting & FAQ
 
-- **AMV button does not appear in match:** Confirm you selected **Classic 2D** view (not 3D or Tactical), and check `<FM27>\BepInEx\LogOutput.log` for `Loading [AMV Perspective 1.0.1]`.
-- **Installer says BepInEx cannot be verified:** AMV requires `BepInEx 6.0.0-be.794` (`commit 54792c7c`) and refuses to blindly overwrite unknown or conflicting loaders to protect your existing mods.
+- **AMV button does not appear in match:** Confirm you selected **Classic 2D** view (not 3D or Tactical), and check `<FM27>\BepInEx\LogOutput.log` for `Loading [AMV Perspective 1.0.2]`.
+- **Installer warns about Unverified BepInEx or blocks installation:** AMV is live-verified on `BepInEx 6.0.0-be.785`, `6.0.0-be.791`, and `6.0.0-be.794` (x64 IL2CPP). Other structurally valid BepInEx 6 x64 IL2CPP builds require your explicit confirmation in Setup; Mono, 32-bit, BepInEx 5, MelonLoader, and incomplete setups remain blocked to protect your files.
+- **Installer shows a Dual Proxy notice (`winhttp.dll` and `version.dll`):** Both proxy DLLs exist in your FM27 folder (common in multi-mod setups). AMV never deletes or modifies either proxy file; if you experience loader conflicts, verify which proxy your existing mods expect.
 - **Installer says FM27 is running:** Close Football Manager 27 normally and wait a few seconds before retrying.
 - **Does AMV affect save files or match outcomes?** No. AMV modifies only visual rendering in Classic 2D and does not touch save files or simulation data.
 - **Does AMV require FMAE?** No. AMV is completely independent of FMAE.
-- **How do I report a bug?** Include: your FM27 platform & version, Windows version, AMV version (`1.0.1`), steps to reproduce, a screenshot if visual, and `<FM27>\BepInEx\LogOutput.log` (never share personal credentials or unrelated system files).
+- **How do I report a bug?** Include: your FM27 platform & version, Windows version, BepInEx build, AMV version (`1.0.2`), steps to reproduce, a screenshot if visual, and `<FM27>\BepInEx\LogOutput.log` (never share personal credentials or unrelated system files).
