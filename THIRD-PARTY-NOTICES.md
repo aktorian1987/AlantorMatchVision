@@ -1,5 +1,5 @@
 ================================================================================
-ALANTOR MATCH VISION (AMV) — THIRD-PARTY SOFTWARE NOTICES (1.0.1)
+ALANTOR MATCH VISION (AMV) — THIRD-PARTY SOFTWARE NOTICES (1.1.0)
 ================================================================================
 
 PACKAGE SCOPE:
@@ -16,8 +16,8 @@ BepInEx, UnityDoorstop, and Il2CppInterop with compatible versions.
 Verbatim upstream license texts are provided in the LICENSES/ directory.
 Matching corresponding source archives for the bundled LGPL components are
 packaged in:
-  AlantorMatchVision-1.0.1-ThirdParty-Sources.zip
-(distributed alongside the official v1.0.1 GitHub Release).
+  AlantorMatchVision-1.1.0-ThirdParty-Sources.zip
+(to be published alongside the official public release).
 
 --------------------------------------------------------------------------------
 VERIFIED THIRD-PARTY COMPONENTS (STANDALONE ZIP & SETUP.EXE)

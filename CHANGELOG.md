@@ -1,5 +1,37 @@
 # Changelog — Alantor Match Vision (AMV)
 
+## [1.1.0] — The Tactical Evolution Update
+
+### New Visual Experience
+- **Alantor Solid 3D Player Markers:** Introduces volumetric 3D-shaded player discs with team-tinted dark sidewalls, perspective-compensated jersey numbers, and sculpted native two-foot direction indicators. Replaces legacy 2D marker shape and depth presets as the unified AMV marker presentation.
+- **Automatic Native-Height Player Jump Animation:** Player discs automatically elevate in real time according to FM27's native 3D skeleton jump height during aerial duels and headers, accompanied by a soft circular ground shadow (automatic whenever AMV is active in Classic 2D; no artificial jumps).
+
+### Tactical Analysis
+- **Six Independent On-Pitch Live Analysis Overlays (Default Off):**
+  - **Historical Heatmap (`Full Match` / `Last 45m` / `Last 30m` / `Last 15m`):** Full-match player movement density independent of highlight mode, with P98 soft normalization for clear outfield readability.
+  - **Team Shape (Convex Hull):** Live geometric footprint (`m²`), team width, and team depth for active outfield players (excluding goalkeepers).
+  - **Tactical Lines:** Observed defensive, midfield, and attacking line heights with block length and inter-line distances.
+  - **Pitch Control:** Smooth real-time geometric territory control regions with organic boundary contours and team control percentages.
+  - **Attack Direction:** Full-match Left / Centre / Right attacking corridor percentages rendered flat on the pitch plane with camera-aware text orientation.
+  - **Live Open Passing Lanes:** Up to four live geometric passing corridors from the active ball carrier with dribble possession continuity.
+
+### Customization
+- **Player Marker Size (`50%`–`150%`, default `100%`, step `10%`):** Live proportional scaling of Solid discs, direction feet, jersey numbers, jump shadows, and name-label clearance.
+- **Ball Size (`50%`–`200%`, default `100%`, step `10%`):** Live match-ball size customization in Classic 2D.
+
+### User Interface
+- **Native Toolbar Integration:** **Analysis / Analiz** and **AMV** buttons integrate cleanly beside FM27's native top-right match controls in Classic 2D.
+- **Streamlined AMV & Analysis Panels:** Removed legacy Shape/Depth and Solid/Classic toggles; added independent on-pitch analysis panel with per-layer opacity, heatmap time window controls, and one-click defaults restoration (full TR/EN localization).
+
+### Performance & Reliability
+- Separated real-time tactical overlays from statistical sampling for smooth frame-rate-independent motion.
+- Prewarmed reusable meshes and render pools with zero computation for disabled analysis overlays.
+- Clean lifecycle restoration and resource cleanup across highlights, replays, pause, camera switches, and match transitions.
+
+### Compatibility & Installation
+- Continues single-DLL `Il2CppInterop.Runtime 1.5.3.0` compatibility across installer-verified `BepInEx 6.0.0-be.785`, `6.0.0-be.791`, and `6.0.0-be.794` (Windows x64 IL2CPP); clean Setup and Standalone installs bundle official `BepInEx 6.0.0-be.794`.
+- Seamless upgrade from `v1.0.x` preserving existing camera/pitch preferences, shared BepInEx runtime, and third-party mods while initializing new `v1.1.0` settings safely.
+
 ## [1.0.2] — Compatibility Update
 
 ### Cross-Version BepInEx Compatibility (Single DLL)
@@ -37,19 +69,3 @@ Fixed an issue where certain native Classic 2D zoom levels could prevent AMV fro
 ### Verified Platform
 - Verified on **Windows x64 — Epic Games Football Manager 27** (Unity `6000.3.18f1-custom2`, `BepInEx 6.0.0-be.794` IL2CPP).
 - Steam Windows x64, FMAE simultaneous use, 125%/150% DPI, and non-16:9 displays have not been live-tested in this release.
-
----
-
-## [1.0.0-rc.3] — 2026-12-23
-
-- Added automatic kit-based colors for player and substitute markers (no new setting or user action required).
-- Completed H.6 final release validation (`RC2 → RC3` upgrade, isolated Standalone & PluginOnly verification, uninstaller ownership safety, multi-match live validation with `0` AMV errors).
-
-## [1.0.0-rc.2] — 2026-12-22
-
-- Integrated the approved horizontal Alantor Match Vision logo into the in-game AMV settings panel header via embedded PNG resource with transparent alpha and automatic typographic fallback.
-- Integrated approved Alantor Match Vision artwork and multi-resolution `AMV_Icon.ico` into the Windows Setup and Uninstall wizards (TR/EN) and fixed localized uninstaller dialog title.
-
-## [1.0.0-rc.1] — 2026-12-22
-
-- Initial release candidate with single version authority, portable ZIP packages, Windows Inno Setup installer/uninstaller, TR/EN documentation, and third-party license notices.
